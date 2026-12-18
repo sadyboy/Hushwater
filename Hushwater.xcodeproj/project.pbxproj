@@ -1,0 +1,428 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		012E6AAF80C92A71BC2F76D6 /* SplashScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B735317775E08C7E04CD8D /* SplashScene.swift */; };
+		083F9BECE3149AB60556DAFE /* Puppets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6034F82F1EE4D5B016A21D51 /* Puppets.swift */; };
+		186217CA0F90B5247426F714 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C58FBF8E6C8B060112787705 /* AppDelegate.swift */; };
+		20B54AD2FF432ADA4D9F7712 /* bite.wav in Resources */ = {isa = PBXBuildFile; fileRef = 289046AD8F02B73EF653FF4D /* bite.wav */; };
+		22F2B9E57EF39AF25A99BE73 /* LibraryScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DC86720573F8D43A8ABCFD6 /* LibraryScene.swift */; };
+		24942D1A371813196E024DB1 /* snap.wav in Resources */ = {isa = PBXBuildFile; fileRef = 745A98D4392AEA8129D4CD64 /* snap.wav */; };
+		2543B092C307A3DA5A4F04EC /* water.wav in Resources */ = {isa = PBXBuildFile; fileRef = B95B9FA13CA100867DA761CE /* water.wav */; };
+		2A86790756755332C1964006 /* BricolageGrotesque-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 805826ABF08C3B28566082A4 /* BricolageGrotesque-Medium.ttf */; };
+		32D6536F9E55DD26990DDBAF /* BricolageGrotesque-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C3AF80E961FACC975B30CC3D /* BricolageGrotesque-Bold.ttf */; };
+		3E5B2DB716A96786AE598B9E /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADF62178ACC12D3496D013EB /* Store.swift */; };
+		4B17A0232508108BF6C8C16F /* Caprasimo-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9B228C22833A68BAFDC22F99 /* Caprasimo-Regular.ttf */; };
+		5180F61457297532B46A0142 /* Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A6B084E9C492B0102D41CD0 /* Controls.swift */; };
+		5C2944D6EEB018DEFFD0151C /* ProfileScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6972620DB4568C5D8ED5ABEF /* ProfileScene.swift */; };
+		5D4FF6E4537E1FFE0139951F /* LessonsScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C136C3BBE81F90FA53FC44 /* LessonsScene.swift */; };
+		6445D098E8AAC8B622F92AEB /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AE0D824FEE5587368FA48E5 /* Catalog.swift */; };
+		674FCB78A022041A5946D7AD /* DemoNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BED94019B8000007E28DF81 /* DemoNode.swift */; };
+		90002F178D301B3D89DBBDC8 /* reel.wav in Resources */ = {isa = PBXBuildFile; fileRef = FC1C18A7FE40EF2519535D99 /* reel.wav */; };
+		92BD27EEFD8E8B17905318D6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ADDC7B11B4420569C0985B13 /* Assets.xcassets */; };
+		9716B69DB62FD007B57E4C9A /* BaseScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 552EFD661125F0CB0F2B836E /* BaseScene.swift */; };
+		98D683112F5BE3520652F128 /* OFL-BricolageGrotesque.txt in Resources */ = {isa = PBXBuildFile; fileRef = D6D71A7624072AFDFDA8254E /* OFL-BricolageGrotesque.txt */; };
+		A8F001E09D03AEA0F1B8F539 /* OnboardingScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E36ECB80E6505B1811E2120 /* OnboardingScene.swift */; };
+		ACFAF2A9FDEE95AD1C5110FC /* NotesScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3726EB97FADEC94F76220243 /* NotesScene.swift */; };
+		AE89064CB1B92B91EC16C504 /* nibble.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4231A3F73CC567A0644AFB32 /* nibble.wav */; };
+		B43227BF7BBF34CDBD09C767 /* win.wav in Resources */ = {isa = PBXBuildFile; fileRef = B20E661A6F0BF73F3F4BF1E3 /* win.wav */; };
+		B49729969B34CD0C1A409196 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFEBE6F57D54E84871C88942 /* Theme.swift */; };
+		BB18ECDDE35A2018DE1B54E7 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB9E4740BFDB44A8F276CE32 /* SceneDelegate.swift */; };
+		C51BE27FCFC4FAD201623755 /* bell.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6DA148B8F702BC2026A0368C /* bell.wav */; };
+		CBBA573699605E18C2CF409A /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F076CE04E16758D31A9863D1 /* GameViewController.swift */; };
+		CCB7B5EF87B3EA1772D83BF2 /* tap.wav in Resources */ = {isa = PBXBuildFile; fileRef = E389E9B41B356B1A6914CBB6 /* tap.wav */; };
+		CD95A143ECF8B15F26F081C8 /* FishingScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DE9003368ABBFA9C81E7F81 /* FishingScene.swift */; };
+		D3781DC82BCBA0D8729054B6 /* TownScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A93D09D0CBB86C8266C7A5 /* TownScene.swift */; };
+		D6D0CA4EB5F91B8A1D8DEB88 /* splash.wav in Resources */ = {isa = PBXBuildFile; fileRef = 91064A058293499A885AA926 /* splash.wav */; };
+		DB9527F8EEA6099ABAFC7880 /* OFL-Caprasimo.txt in Resources */ = {isa = PBXBuildFile; fileRef = F153617950D59333C77F1096 /* OFL-Caprasimo.txt */; };
+		E1A441D9D9B0B3C6CC072FB9 /* RestScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6930CA710AEA99B0CDDDBEFD /* RestScene.swift */; };
+		E670B631B26D0E0CF4A6D42B /* hammer.wav in Resources */ = {isa = PBXBuildFile; fileRef = 33957382E7CB7FCE4B412EDF /* hammer.wav */; };
+		E767FB5BE33F24E689A35D0E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 38F391731172921A1D243FC9 /* PrivacyInfo.xcprivacy */; };
+		E8E785C7D688AE7330690531 /* RodsScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E2A801B579B3D4164C98CB /* RodsScene.swift */; };
+		ECC50E8716222763F3B561E0 /* coin.wav in Resources */ = {isa = PBXBuildFile; fileRef = 18774646CE3D132EE2A2DC55 /* coin.wav */; };
+		F572176147FE5E79C73E5AE6 /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2813638905B92AE8536C4243 /* Sound.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		18774646CE3D132EE2A2DC55 /* coin.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = coin.wav; sourceTree = "<group>"; };
+		2813638905B92AE8536C4243 /* Sound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
+		289046AD8F02B73EF653FF4D /* bite.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bite.wav; sourceTree = "<group>"; };
+		33957382E7CB7FCE4B412EDF /* hammer.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = hammer.wav; sourceTree = "<group>"; };
+		3726EB97FADEC94F76220243 /* NotesScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesScene.swift; sourceTree = "<group>"; };
+		38F391731172921A1D243FC9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3DE9003368ABBFA9C81E7F81 /* FishingScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FishingScene.swift; sourceTree = "<group>"; };
+		4231A3F73CC567A0644AFB32 /* nibble.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = nibble.wav; sourceTree = "<group>"; };
+		4DC86720573F8D43A8ABCFD6 /* LibraryScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryScene.swift; sourceTree = "<group>"; };
+		4E36ECB80E6505B1811E2120 /* OnboardingScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingScene.swift; sourceTree = "<group>"; };
+		51E2A801B579B3D4164C98CB /* RodsScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RodsScene.swift; sourceTree = "<group>"; };
+		552EFD661125F0CB0F2B836E /* BaseScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseScene.swift; sourceTree = "<group>"; };
+		56A93D09D0CBB86C8266C7A5 /* TownScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TownScene.swift; sourceTree = "<group>"; };
+		5BED94019B8000007E28DF81 /* DemoNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoNode.swift; sourceTree = "<group>"; };
+		6034F82F1EE4D5B016A21D51 /* Puppets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Puppets.swift; sourceTree = "<group>"; };
+		67D8253B9F5AF624ABE5238D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6930CA710AEA99B0CDDDBEFD /* RestScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestScene.swift; sourceTree = "<group>"; };
+		6972620DB4568C5D8ED5ABEF /* ProfileScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileScene.swift; sourceTree = "<group>"; };
+		6A6B084E9C492B0102D41CD0 /* Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Controls.swift; sourceTree = "<group>"; };
+		6AE0D824FEE5587368FA48E5 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		6DA148B8F702BC2026A0368C /* bell.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bell.wav; sourceTree = "<group>"; };
+		73B735317775E08C7E04CD8D /* SplashScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScene.swift; sourceTree = "<group>"; };
+		745A98D4392AEA8129D4CD64 /* snap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = snap.wav; sourceTree = "<group>"; };
+		805826ABF08C3B28566082A4 /* BricolageGrotesque-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BricolageGrotesque-Medium.ttf"; sourceTree = "<group>"; };
+		91064A058293499A885AA926 /* splash.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = splash.wav; sourceTree = "<group>"; };
+		9B228C22833A68BAFDC22F99 /* Caprasimo-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Caprasimo-Regular.ttf"; sourceTree = "<group>"; };
+		A4C136C3BBE81F90FA53FC44 /* LessonsScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonsScene.swift; sourceTree = "<group>"; };
+		ADDC7B11B4420569C0985B13 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ADF62178ACC12D3496D013EB /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		B20E661A6F0BF73F3F4BF1E3 /* win.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = win.wav; sourceTree = "<group>"; };
+		B95B9FA13CA100867DA761CE /* water.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = water.wav; sourceTree = "<group>"; };
+		C3AF80E961FACC975B30CC3D /* BricolageGrotesque-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BricolageGrotesque-Bold.ttf"; sourceTree = "<group>"; };
+		C58FBF8E6C8B060112787705 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		CFEBE6F57D54E84871C88942 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		D6D71A7624072AFDFDA8254E /* OFL-BricolageGrotesque.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-BricolageGrotesque.txt"; sourceTree = "<group>"; };
+		DB9E4740BFDB44A8F276CE32 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		E389E9B41B356B1A6914CBB6 /* tap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = tap.wav; sourceTree = "<group>"; };
+		F076CE04E16758D31A9863D1 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		F153617950D59333C77F1096 /* OFL-Caprasimo.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Caprasimo.txt"; sourceTree = "<group>"; };
+		F5BF48AA40CAD7891EB709FC /* Hushwater.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hushwater.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC1C18A7FE40EF2519535D99 /* reel.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = reel.wav; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2609344FA76552A3EDB5D460 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		107135D82C0898ACC5295C33 /* Hushwater */ = {
+			isa = PBXGroup;
+			children = (
+				30BAE363BF904CFF4BA52B3A /* App */,
+				5624E3F01804C9A0FC687E23 /* Core */,
+				811C888878047616F2377645 /* UI */,
+				C2C1A3B7078C64F8C78C3EB2 /* Scenes */,
+				89F3D1F51B84E8DAC7C9ABDB /* Fonts */,
+				F02800FE8383201B9C98FF17 /* Sounds */,
+				ADDC7B11B4420569C0985B13 /* Assets.xcassets */,
+				67D8253B9F5AF624ABE5238D /* Info.plist */,
+				38F391731172921A1D243FC9 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Hushwater;
+			sourceTree = "<group>";
+		};
+		30BAE363BF904CFF4BA52B3A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C58FBF8E6C8B060112787705 /* AppDelegate.swift */,
+				F076CE04E16758D31A9863D1 /* GameViewController.swift */,
+				DB9E4740BFDB44A8F276CE32 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3936A56E033FE156B0D38F79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* Hushwater.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5624E3F01804C9A0FC687E23 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				6AE0D824FEE5587368FA48E5 /* Catalog.swift */,
+				2813638905B92AE8536C4243 /* Sound.swift */,
+				ADF62178ACC12D3496D013EB /* Store.swift */,
+				CFEBE6F57D54E84871C88942 /* Theme.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		811C888878047616F2377645 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				552EFD661125F0CB0F2B836E /* BaseScene.swift */,
+				6A6B084E9C492B0102D41CD0 /* Controls.swift */,
+				5BED94019B8000007E28DF81 /* DemoNode.swift */,
+				6034F82F1EE4D5B016A21D51 /* Puppets.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		89F3D1F51B84E8DAC7C9ABDB /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				C3AF80E961FACC975B30CC3D /* BricolageGrotesque-Bold.ttf */,
+				805826ABF08C3B28566082A4 /* BricolageGrotesque-Medium.ttf */,
+				9B228C22833A68BAFDC22F99 /* Caprasimo-Regular.ttf */,
+				D6D71A7624072AFDFDA8254E /* OFL-BricolageGrotesque.txt */,
+				F153617950D59333C77F1096 /* OFL-Caprasimo.txt */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		C2C1A3B7078C64F8C78C3EB2 /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				3DE9003368ABBFA9C81E7F81 /* FishingScene.swift */,
+				A4C136C3BBE81F90FA53FC44 /* LessonsScene.swift */,
+				4DC86720573F8D43A8ABCFD6 /* LibraryScene.swift */,
+				3726EB97FADEC94F76220243 /* NotesScene.swift */,
+				4E36ECB80E6505B1811E2120 /* OnboardingScene.swift */,
+				6972620DB4568C5D8ED5ABEF /* ProfileScene.swift */,
+				6930CA710AEA99B0CDDDBEFD /* RestScene.swift */,
+				51E2A801B579B3D4164C98CB /* RodsScene.swift */,
+				73B735317775E08C7E04CD8D /* SplashScene.swift */,
+				56A93D09D0CBB86C8266C7A5 /* TownScene.swift */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		F02800FE8383201B9C98FF17 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				6DA148B8F702BC2026A0368C /* bell.wav */,
+				289046AD8F02B73EF653FF4D /* bite.wav */,
+				18774646CE3D132EE2A2DC55 /* coin.wav */,
+				33957382E7CB7FCE4B412EDF /* hammer.wav */,
+				4231A3F73CC567A0644AFB32 /* nibble.wav */,
+				FC1C18A7FE40EF2519535D99 /* reel.wav */,
+				745A98D4392AEA8129D4CD64 /* snap.wav */,
+				91064A058293499A885AA926 /* splash.wav */,
+				E389E9B41B356B1A6914CBB6 /* tap.wav */,
+				B95B9FA13CA100867DA761CE /* water.wav */,
+				B20E661A6F0BF73F3F4BF1E3 /* win.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		FAD58DE7366495DB4650CFEF = {
+			isa = PBXGroup;
+			children = (
+				107135D82C0898ACC5295C33 /* Hushwater */,
+				3936A56E033FE156B0D38F79 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* Hushwater */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 313A21D5BADC6F5632238EBF /* Build configuration list for PBXNativeTarget "Hushwater" */;
+			buildPhases = (
+				25D902C24283AB8CFBAC54DF /* Sources */,
+				2609344FA76552A3EDB5D460 /* Frameworks */,
+				9B207167E5381C47682C6B4F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Hushwater;
+			productName = Hushwater;
+			productReference = F5BF48AA40CAD7891EB709FC /* Hushwater.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4DC844ABCCFC0D132D087C1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 288404204E3D452229308317 /* Build configuration list for PBXProject "Hushwater" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FAD58DE7366495DB4650CFEF;
+			productRefGroup = 3936A56E033FE156B0D38F79 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* Hushwater */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9B207167E5381C47682C6B4F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32D6536F9E55DD26990DDBAF /* BricolageGrotesque-Bold.ttf in Resources */,
+				2A86790756755332C1964006 /* BricolageGrotesque-Medium.ttf in Resources */,
+				4B17A0232508108BF6C8C16F /* Caprasimo-Regular.ttf in Resources */,
+				98D683112F5BE3520652F128 /* OFL-BricolageGrotesque.txt in Resources */,
+				DB9527F8EEA6099ABAFC7880 /* OFL-Caprasimo.txt in Resources */,
+				C51BE27FCFC4FAD201623755 /* bell.wav in Resources */,
+				20B54AD2FF432ADA4D9F7712 /* bite.wav in Resources */,
+				ECC50E8716222763F3B561E0 /* coin.wav in Resources */,
+				E670B631B26D0E0CF4A6D42B /* hammer.wav in Resources */,
+				AE89064CB1B92B91EC16C504 /* nibble.wav in Resources */,
+				90002F178D301B3D89DBBDC8 /* reel.wav in Resources */,
+				24942D1A371813196E024DB1 /* snap.wav in Resources */,
+				D6D0CA4EB5F91B8A1D8DEB88 /* splash.wav in Resources */,
+				CCB7B5EF87B3EA1772D83BF2 /* tap.wav in Resources */,
+				2543B092C307A3DA5A4F04EC /* water.wav in Resources */,
+				B43227BF7BBF34CDBD09C767 /* win.wav in Resources */,
+				92BD27EEFD8E8B17905318D6 /* Assets.xcassets in Resources */,
+				E767FB5BE33F24E689A35D0E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25D902C24283AB8CFBAC54DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				186217CA0F90B5247426F714 /* AppDelegate.swift in Sources */,
+				CBBA573699605E18C2CF409A /* GameViewController.swift in Sources */,
+				BB18ECDDE35A2018DE1B54E7 /* SceneDelegate.swift in Sources */,
+				6445D098E8AAC8B622F92AEB /* Catalog.swift in Sources */,
+				F572176147FE5E79C73E5AE6 /* Sound.swift in Sources */,
+				3E5B2DB716A96786AE598B9E /* Store.swift in Sources */,
+				B49729969B34CD0C1A409196 /* Theme.swift in Sources */,
+				9716B69DB62FD007B57E4C9A /* BaseScene.swift in Sources */,
+				5180F61457297532B46A0142 /* Controls.swift in Sources */,
+				674FCB78A022041A5946D7AD /* DemoNode.swift in Sources */,
+				083F9BECE3149AB60556DAFE /* Puppets.swift in Sources */,
+				CD95A143ECF8B15F26F081C8 /* FishingScene.swift in Sources */,
+				5D4FF6E4537E1FFE0139951F /* LessonsScene.swift in Sources */,
+				22F2B9E57EF39AF25A99BE73 /* LibraryScene.swift in Sources */,
+				ACFAF2A9FDEE95AD1C5110FC /* NotesScene.swift in Sources */,
+				A8F001E09D03AEA0F1B8F539 /* OnboardingScene.swift in Sources */,
+				5C2944D6EEB018DEFFD0151C /* ProfileScene.swift in Sources */,
+				E1A441D9D9B0B3C6CC072FB9 /* RestScene.swift in Sources */,
+				E8E785C7D688AE7330690531 /* RodsScene.swift in Sources */,
+				012E6AAF80C92A71BC2F76D6 /* SplashScene.swift in Sources */,
+				D3781DC82BCBA0D8729054B6 /* TownScene.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		626726E60BD1215F36719A30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Hushwater/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pier Nine";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rafaeldennis.piernine;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		64E1E1CBE1CA8E88EF3A838A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B69466B536F8CE43B6356EC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E7D707A26E7F7B6FF52C489C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Hushwater/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pier Nine";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rafaeldennis.piernine;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		288404204E3D452229308317 /* Build configuration list for PBXProject "Hushwater" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B69466B536F8CE43B6356EC1 /* Debug */,
+				64E1E1CBE1CA8E88EF3A838A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		313A21D5BADC6F5632238EBF /* Build configuration list for PBXNativeTarget "Hushwater" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				626726E60BD1215F36719A30 /* Debug */,
+				E7D707A26E7F7B6FF52C489C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C /* Project object */;
+}
